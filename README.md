@@ -28,5 +28,7 @@ Lihat `data/README.md`.
 Model hanya memperkirakan emosi dari teks, bukan membaca perasaan asli seseorang.
 
 ## Anggota Kelompok
-- Nama 1 - tugas
-- Nama 2 - tugas
+Adistya Trias Romadhona (21108052610001) 
+Amel Galuh Lukhita (21108052610012) 
+Aziz Sugiyantoro Putro (21108052610022) 
+Chelsea Novita Aulia (21108052610029)
