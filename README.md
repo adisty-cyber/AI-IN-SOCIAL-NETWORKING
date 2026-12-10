@@ -22,7 +22,7 @@ streamlit run app.py       # demo
 Lihat `data/README.md`.
 
 ## Hasil
-(isi tabel perbandingan model dan confusion matrix di sini)
+(isi tabel perbandingan model dan confusion matrix  di sini)
 
 ## Etika
 Model hanya memperkirakan emosi dari teks, bukan membaca perasaan asli seseorang.
